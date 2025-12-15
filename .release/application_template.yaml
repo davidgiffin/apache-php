@@ -50,3 +50,5 @@ workflows:
           - release.remove_environment
 app_imports:
   - name: apache-php-green
+  - name: apache-php
+    branch: willett/testing
