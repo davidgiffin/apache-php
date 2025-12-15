@@ -50,10 +50,5 @@ workflows:
           - release.remove_environment
 app_imports:
   - name: apache-php-blue
-    pull_request_labels:
-      - import-blue
-      - import-all
+    branch: main
   - name: apache-php-green
-    pull_request_labels:
-      - import-green
-      - import-all
