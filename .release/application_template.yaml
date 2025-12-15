@@ -49,6 +49,4 @@ workflows:
         tasks:
           - release.remove_environment
 app_imports:
-  - name: apache-php-blue
-    branch: main
   - name: apache-php-green
