@@ -27,11 +27,11 @@ services:
         port: "80"
         loadbalancer: false
     readiness_probe:
-          http_get:
-            path: /
-            port: 80
-          initial_delay_seconds: 5
-          period_seconds: 1
+      http_get:
+        path: /
+        port: 80
+      initial_delay_seconds: 5
+      period_seconds: 1
 workflows:
   - name: setup
     parallelize:
@@ -48,7 +48,3 @@ workflows:
       - step: remove-environment
         tasks:
           - release.remove_environment
-app_imports:
-  - name: apache-php-blue
-    branch: main
-  - name: apache-php-green
