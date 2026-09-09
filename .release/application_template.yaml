@@ -50,3 +50,6 @@ workflows:
           - release.remove_environment
 
 # feature-template-test: push-1788971545
+app_imports:
+  - name: apache-php-green
+    branch: main
