@@ -1,7 +1,7 @@
 ---
 defaults:
   - key: TEMPLATE_BRANCH
-    value: "main"
+    value: "gitops-feature-distinct-template"
 services:
   web: []
 mapping: {}
