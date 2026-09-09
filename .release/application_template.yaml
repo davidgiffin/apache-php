@@ -1,7 +1,7 @@
 ---
 execution_type: server
 domain: release.gethandsup.com
-repo_name: jstotz/apache-php
+repo_name: davidgiffin/apache-php
 hostnames:
   - web: web-apache-php-${env_id}.${domain}
 environment_templates:
@@ -16,7 +16,7 @@ resources:
   replicas: 1
 services:
   - name: web
-    image: jstotz/apache-php/web
+    image: davidgiffin/apache-php/web
     build:
       context: app
     has_repo: true
