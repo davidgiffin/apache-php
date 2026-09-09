@@ -2,6 +2,8 @@
 defaults:
   - key: TEMPLATE_BRANCH
     value: "main"
+  - key: WEBHOOK_TEST
+    value: "push-1"
 services:
   web: []
 mapping: {}
