@@ -1,7 +1,0 @@
----
-defaults:
-  - key: TEMPLATE_BRANCH
-    value: "main"
-services:
-  web: []
-mapping: {}
